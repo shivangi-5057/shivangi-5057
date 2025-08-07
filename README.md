@@ -1,16 +1,19 @@
-## Hi there 👋
+## 👋 Hey there, I'm Shivangi
 
-<!--
-**shivangi-5057/shivangi-5057** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech CSE student passionate about building real-world applications, exploring diverse tech domains, and contributing to open-source.
 
-Here are some ideas to get you started:
+### 💻 Skills
+- **Languages:** PHP, JavaScript, Python  
+- **Frameworks & Tools:** React, AWS S3, HTML/CSS, MySQL  
+- **Currently Learning:** WordPress Plugin Dev, Open Source Contributions  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects
+- 📰 Ghost News App (React + API)
+- ☁️ Simple File Uploader with AWS S3
+- 🛒 Amazon Clone (HTML/CSS)
+
+### 🌱 Goals
+- Contribute actively to open-source projects across different tech stacks  
+- Keep learning and experimenting with new tools and technologies  
+- Build meaningful solutions that solve real-world problems  
+- Collaborate with developers and grow through community engagement
